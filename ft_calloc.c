@@ -6,7 +6,7 @@
 /*   By: maarslan <maarslan@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 23:25:52 by maarslan          #+#    #+#             */
-/*   Updated: 2026/12/10 08:11:48 by maarslan         ###   ########.fr       */
+/*   Updated: 2026/12/13 09:51:46 by maarslan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 void	*ft_calloc(size_t count, size_t size)
 {
-	char *ptr;
+	char	*ptr;
 
 	if (size != 0 && count > (size_t)-1 / size)
 		return (NULL);

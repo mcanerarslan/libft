@@ -6,7 +6,7 @@
 /*   By: maarslan <maarslan@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 15:13:02 by maarslan          #+#    #+#             */
-/*   Updated: 2026/12/13 14:24:39 by maarslan         ###   ########.fr       */
+/*   Updated: 2026/12/14 08:46:49 by maarslan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,5 +40,5 @@ char		*ft_strdup(const char *s);
 
 char		*ft_substr(char const *s, unsigned int start, size_t len);
 char		*ft_strjoin(char const *s1, char const *s2);
-static int	is_in_set(char c, const char *set);
+char		*ft_strtrim(char const *s1, char const *set);
 #endif

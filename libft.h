@@ -6,7 +6,7 @@
 /*   By: maarslan <maarslan@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 15:13:02 by maarslan          #+#    #+#             */
-/*   Updated: 2026/12/17 23:11:09 by maarslan         ###   ########.fr       */
+/*   Updated: 2026/12/18 10:40:06 by maarslan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,4 +44,5 @@ char		*ft_strtrim(char const *s1, char const *set);
 char		**ft_split(char const *s, char c);
 char		*ft_strmapi(char const *s, char (*f)(unsigned int, char));
 char		*ft_itoa(int n);
+void		ft_striteri(char *s, void (*f)(unsigned int, char*));
 #endif

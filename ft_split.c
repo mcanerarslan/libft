@@ -44,31 +44,43 @@ static void	free_all(char **arr, size_t k)
 	free(arr);
 }
 
-char	**ft_split(char const *s, char c)
+static int	fill_words(char **arr, char const *s, char c)
 {
-	char	**arr;
 	size_t	i;
 	size_t	k;
 	size_t	len;
+
+	i = 0;
+	k = 0;
+	while (s[i])
+	{
+		while (s[i] == c)
+			i++;
+		if (!s[i])
+			break ;
+		len = 0;
+		while (s[i + len] && s[i + len] != c)
+			len++;
+		arr[k] = ft_substr(s, i, len);
+		if (!arr[k])
+			return (free_all(arr, k), 0);
+		i += len;
+		k++;
+	}
+	arr[k] = NULL;
+	return (1);
+}
+
+char	**ft_split(char const *s, char c)
+{
+	char	**arr;
 
 	if (!s)
 		return (NULL);
 	arr = (char **)malloc(sizeof(char *) * (count_words(s, c) + 1));
 	if (!arr)
 		return (NULL);
-	i = 0;
-	k = 0;
-	while (k < count_words(s, c))
-	{
-		while (s[i] == c)
-			i++;
-		len = 0;
-		while (s[i + len] != c && s[i + len] != '\0')
-			len++;
-		arr[k] = ft_substr(s, i, len);
-		if (!arr[k])
-			return (free_all(arr, k), NULL);
-		i += len;
-		k++;
-	}
+	if (!fill_words(arr, s, c))
+		return (NULL);
+	return (arr);
 }

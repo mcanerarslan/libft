@@ -6,14 +6,13 @@
 /*   By: maarslan <maarslan@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 11:00:10 by maarslan          #+#    #+#             */
-/*   Updated: 2026/12/20 11:43:54 by maarslan         ###   ########.fr       */
+/*   Updated: 2026/12/20 14:31:15 by maarslan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 
-# include <stddef.h>
 # include <stdlib.h>
 
 typedef struct s_list

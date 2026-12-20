@@ -6,7 +6,7 @@
 /*   By: maarslan <maarslan@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 09:55:54 by maarslan          #+#    #+#             */
-/*   Updated: 2026/12/13 10:30:13 by maarslan         ###   ########.fr       */
+/*   Updated: 2026/12/20 13:53:36 by maarslan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,14 +16,16 @@ char	*ft_strdup(const char *s)
 {
 	char	*dup;
 	size_t	i;
+	size_t	len;
 
 	if (!s)
 		return (NULL);
 	i = 0;
-	dup = malloc(ft_strlen(s) + 1);
+	len = ft_strlen(s);
+	dup = malloc(len + 1);
 	if (!dup)
 		return (NULL);
-	while (i < ft_strlen(s))
+	while (i < len)
 	{
 		dup[i] = s[i];
 		i++;

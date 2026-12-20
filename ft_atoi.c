@@ -6,7 +6,7 @@
 /*   By: maarslan <maarslan@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 23:02:31 by maarslan          #+#    #+#             */
-/*   Updated: 2026/12/13 09:51:58 by maarslan         ###   ########.fr       */
+/*   Updated: 2026/12/20 13:56:08 by maarslan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ int	ft_atoi(const char *str)
 {
 	size_t	i;
 	int		pn;
-	int		nb;
+	long	nb;
 
 	i = 0;
 	pn = 1;

@@ -16,15 +16,18 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*nl;
 	t_list	*nn;
+	void	*content;
 
 	if (!lst || !f || !del)
 		return (NULL);
 	nl = NULL;
 	while (lst)
 	{
-		nn = ft_lstnew(f(lst->content));
+		content = f(lst->content);
+		nn = ft_lstnew(content);
 		if (!nn)
 		{
+			del(content);
 			ft_lstclear(&nl, del);
 			return (NULL);
 		}
